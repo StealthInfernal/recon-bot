@@ -1753,5 +1753,16 @@
   "new": [],
   "new_count": 0,
   "total": 345
+ },
+ {
+  "changed": [
+   "a-api.rippling.com",
+   "a-cdn.rippling.com"
+  ],
+  "changed_count": 2,
+  "date": "2026-12-02T15:33:24.709614+00:00",
+  "new": [],
+  "new_count": 0,
+  "total": 345
  }
 ]
