@@ -1865,5 +1865,15 @@
   "new": [],
   "new_count": 0,
   "total": 345
+ },
+ {
+  "changed": [
+   "www-d.rippling.com"
+  ],
+  "changed_count": 1,
+  "date": "2026-12-05T15:47:38.053184+00:00",
+  "new": [],
+  "new_count": 0,
+  "total": 345
  }
 ]

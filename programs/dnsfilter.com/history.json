@@ -1192,5 +1192,15 @@
   "new": [],
   "new_count": 0,
   "total": 477
+ },
+ {
+  "changed": [
+   "try.dnsfilter.com"
+  ],
+  "changed_count": 1,
+  "date": "2026-12-05T15:07:12.743065+00:00",
+  "new": [],
+  "new_count": 0,
+  "total": 477
  }
 ]
