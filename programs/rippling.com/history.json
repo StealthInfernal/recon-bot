@@ -1875,5 +1875,17 @@
   "new": [],
   "new_count": 0,
   "total": 345
+ },
+ {
+  "changed": [
+   "dd.rippling.com",
+   "partnerhub.rippling.com",
+   "support.rippling.com"
+  ],
+  "changed_count": 3,
+  "date": "2026-12-06T00:38:01.933846+00:00",
+  "new": [],
+  "new_count": 0,
+  "total": 345
  }
 ]
