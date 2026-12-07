@@ -1236,5 +1236,16 @@
   "new": [],
   "new_count": 0,
   "total": 477
+ },
+ {
+  "changed": [
+   "download-dev.dnsfilter.com",
+   "grd-connect-api.dnsfilter.com"
+  ],
+  "changed_count": 2,
+  "date": "2026-12-07T05:54:15.435738+00:00",
+  "new": [],
+  "new_count": 0,
+  "total": 477
  }
 ]
