@@ -1943,5 +1943,15 @@
   "new": [],
   "new_count": 0,
   "total": 345
+ },
+ {
+  "changed": [
+   "dd.rippling.com"
+  ],
+  "changed_count": 1,
+  "date": "2026-12-09T09:59:26.355589+00:00",
+  "new": [],
+  "new_count": 0,
+  "total": 345
  }
 ]
