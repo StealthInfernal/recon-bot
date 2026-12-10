@@ -1953,5 +1953,24 @@
   "new": [],
   "new_count": 0,
   "total": 345
+ },
+ {
+  "changed": [
+   "authorized-assets.rippling.com",
+   "dcgn-sckt.rippling.com",
+   "get.rippling.com",
+   "hardware-cdn.rippling.com",
+   "help1.rippling.com",
+   "img.see.rippling.com",
+   "keener.rippling.com",
+   "reports.rippling.com",
+   "static-app.rippling.com",
+   "www-g.rippling.com"
+  ],
+  "changed_count": 10,
+  "date": "2026-12-10T02:27:03.194863+00:00",
+  "new": [],
+  "new_count": 0,
+  "total": 345
  }
 ]
