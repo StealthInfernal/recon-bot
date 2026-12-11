@@ -1972,5 +1972,35 @@
   "new": [],
   "new_count": 0,
   "total": 345
+ },
+ {
+  "changed": [
+   "a-api.rippling.com",
+   "ai-gateway.rippling.com",
+   "api.ai-gateway.rippling.com",
+   "api.rippling.com",
+   "app.rippling.com",
+   "ats.eu1.rippling.com",
+   "ats.rippling.com",
+   "ats.us1.rippling.com",
+   "authorized-assets.rippling.com",
+   "autodiscover.rippling.com",
+   "community.rippling.com",
+   "customer-software.rippling.com",
+   "dcgn-be.rippling.com",
+   "partnerhub.rippling.com",
+   "rippling.com",
+   "www-a.rippling.com",
+   "www-i.rippling.com",
+   "www-staging-prod.rippling.com",
+   "your.rippling.com",
+   "zendesk1.rippling.com",
+   "zendesk4.rippling.com"
+  ],
+  "changed_count": 21,
+  "date": "2026-12-11T14:04:35.833145+00:00",
+  "new": [],
+  "new_count": 0,
+  "total": 345
  }
 ]
